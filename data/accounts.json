@@ -1,0 +1,138 @@
+{
+    "_counter": 1007,
+    "accounts": {
+        "PB-1001": {
+            "account_number": "PB-1001",
+            "holder_name": "Dani",
+            "balance": 21111.0,
+            "account_type": "savings",
+            "is_active": true,
+            "created_at": "2026-06-18 14:42:46",
+            "transactions": [
+                {
+                    "type": "DEPOSIT",
+                    "amount": 21111.0,
+                    "balance": 21111.0,
+                    "note": "Initial deposit / Account opening",
+                    "timestamp": "2026-06-18 14:42:46"
+                }
+            ]
+        },
+        "PB-1002": {
+            "account_number": "PB-1002",
+            "holder_name": "Ali",
+            "balance": 1111.0,
+            "account_type": "savings",
+            "is_active": true,
+            "created_at": "2026-06-18 14:43:03",
+            "transactions": [
+                {
+                    "type": "DEPOSIT",
+                    "amount": 1111.0,
+                    "balance": 1111.0,
+                    "note": "Initial deposit / Account opening",
+                    "timestamp": "2026-06-18 14:43:03"
+                }
+            ]
+        },
+        "PB-1003": {
+            "account_number": "PB-1003",
+            "holder_name": "Ali",
+            "balance": 1222123.0,
+            "account_type": "current",
+            "is_active": true,
+            "created_at": "2026-06-18 14:45:30",
+            "transactions": [
+                {
+                    "type": "DEPOSIT",
+                    "amount": 1222123.0,
+                    "balance": 1222123.0,
+                    "note": "Initial deposit / Account opening",
+                    "timestamp": "2026-06-18 14:45:30"
+                }
+            ]
+        },
+        "PB-1004": {
+            "account_number": "PB-1004",
+            "holder_name": "Dani",
+            "balance": 7644646.0,
+            "account_type": "current",
+            "is_active": true,
+            "created_at": "2026-06-18 14:46:09",
+            "transactions": [
+                {
+                    "type": "DEPOSIT",
+                    "amount": 7644646.0,
+                    "balance": 7644646.0,
+                    "note": "Initial deposit / Account opening",
+                    "timestamp": "2026-06-18 14:46:09"
+                }
+            ]
+        },
+        "PB-1005": {
+            "account_number": "PB-1005",
+            "holder_name": "Dani",
+            "balance": 322645.0,
+            "account_type": "current",
+            "is_active": true,
+            "created_at": "2026-06-18 14:47:16",
+            "transactions": [
+                {
+                    "type": "DEPOSIT",
+                    "amount": 321423.0,
+                    "balance": 321423.0,
+                    "note": "Initial deposit / Account opening",
+                    "timestamp": "2026-06-18 14:47:16"
+                },
+                {
+                    "type": "DEPOSIT",
+                    "amount": 1222.0,
+                    "balance": 322645.0,
+                    "note": "Transfer from PB-1006",
+                    "timestamp": "2026-06-18 14:48:31"
+                }
+            ]
+        },
+        "PB-1006": {
+            "account_number": "PB-1006",
+            "holder_name": "Aa",
+            "balance": 233345.0,
+            "account_type": "current",
+            "is_active": true,
+            "created_at": "2026-06-18 14:47:43",
+            "transactions": [
+                {
+                    "type": "DEPOSIT",
+                    "amount": 234567.0,
+                    "balance": 234567.0,
+                    "note": "Initial deposit / Account opening",
+                    "timestamp": "2026-06-18 14:47:43"
+                },
+                {
+                    "type": "WITHDRAWAL",
+                    "amount": 1222.0,
+                    "balance": 233345.0,
+                    "note": "Transfer to PB-1005",
+                    "timestamp": "2026-06-18 14:48:31"
+                }
+            ]
+        },
+        "PB-1007": {
+            "account_number": "PB-1007",
+            "holder_name": "Aw",
+            "balance": 23345.0,
+            "account_type": "current",
+            "is_active": true,
+            "created_at": "2026-06-18 14:48:09",
+            "transactions": [
+                {
+                    "type": "DEPOSIT",
+                    "amount": 23345.0,
+                    "balance": 23345.0,
+                    "note": "Initial deposit / Account opening",
+                    "timestamp": "2026-06-18 14:48:09"
+                }
+            ]
+        }
+    }
+}
